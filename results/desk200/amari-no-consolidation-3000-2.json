@@ -1,0 +1,2223 @@
+{
+ "variant": "amari-no-consolidation",
+ "budget": 3000,
+ "seed": 2,
+ "sequence": "rgbd_dataset_freiburg1_desk",
+ "mapping_iterations": 50,
+ "source": "8b70f3cba0b1dca4",
+ "torch": "2.4.1+cu124",
+ "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+ "date": "2026-12-27",
+ "seconds": 626.7444397670006,
+ "backend_seconds": 368.4554713889993,
+ "gaussians": {
+  "final": 2760,
+  "peak": 21322,
+  "per_keyframe": [
+   21322,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760,
+   2760
+  ]
+ },
+ "trajectory": {
+  "ate_cm": 1.6325893385933803,
+  "ate_keyframes_cm": 1.5645779521103294,
+  "rpe_cm": 0.9810707566199814,
+  "rpe_deg": 0.6170183155651757,
+  "frames": 200,
+  "keyframes": 38
+ },
+ "rendering": {
+  "psnr": 16.509809289659774,
+  "dssim": 0.19314946553536824,
+  "lpips": 0.4508391192981175,
+  "depth_l1_cm": 8.829906981970582,
+  "coverage": 0.9793756072010312
+ },
+ "policy": {
+  "budget": 3000,
+  "low_watermark": 0.9,
+  "archive_bytes": 16777216,
+  "hierarchy": {
+   "leaf_size": 0.1,
+   "levels": 5
+  },
+  "prior": {
+   "translation": 0.05,
+   "rotation": 0.05
+  },
+  "eviction": "information",
+  "max_std_growth": 1.05,
+  "guarded_std_growth": 1.02,
+  "directional": true,
+  "consolidation": false,
+  "archive": true,
+  "feedback": true,
+  "refinement": true,
+  "refine_fraction": 0.02,
+  "max_reference_views": 32,
+  "far": 10.0,
+  "archive_margin": 0.25,
+  "feedback_config": {
+   "history": 10,
+   "enter": 1.5,
+   "exit": 1.2,
+   "patience": 3
+  }
+ },
+ "archived": 4,
+ "archive_bytes": 224,
+ "updates": [
+  {
+   "keyframe": 5,
+   "counts": {
+    "evict": 7254,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.5777188800002477,
+    "decide": 0.09991362199980358,
+    "apply": 0.14193500200053677
+   },
+   "report": {
+    "update": 1,
+    "mode": "Normal",
+    "active_before": 9954,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 0,
+    "uncertified": 4885,
+    "guaranteed": 0.0,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      113451.20064616654,
+      265561.0993829283,
+      1083802.7415738318,
+      1711616.7778250559,
+      11391788.718397068,
+      28451768.56364353
+     ],
+     "weakest": [
+      0.7240787154539624,
+      -0.10998108327840166,
+      -0.01429158400716797,
+      -0.11187184583401032,
+      -0.6706087025071027,
+      0.034330511290202155
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 250.7841997404626,
+     "log_det": 85.79546447935441,
+     "worst_std": 0.0029636792025974426
+    },
+    "importance": [
+     1178,
+     1574,
+     1791,
+     5411
+    ]
+   }
+  },
+  {
+   "keyframe": 15,
+   "counts": {
+    "evict": 1977,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.5136507259994687,
+    "decide": 0.0386554979995708,
+    "apply": 0.06106157500107656
+   },
+   "report": {
+    "update": 2,
+    "mode": "Normal",
+    "active_before": 4677,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 7254,
+    "uncertified": 0,
+    "guaranteed": 0.9070295047810736,
+    "weakest_view": 0,
+    "observability": {
+     "eigenvalues": [
+      397959.24600532046,
+      727952.3491397129,
+      3398498.3902197983,
+      6092310.824233225,
+      50088695.045653366,
+      124292423.14719552
+     ],
+     "weakest": [
+      0.7334311441268004,
+      -0.08081581096418765,
+      0.008341172285091911,
+      -0.08080185531130277,
+      -0.6658126055343386,
+      0.07511738053067012
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 312.32450155344253,
+     "log_det": 93.42268000870757,
+     "worst_std": 0.0015843916653936673
+    },
+    "importance": [
+     716,
+     774,
+     365,
+     2822
+    ]
+   }
+  },
+  {
+   "keyframe": 20,
+   "counts": {
+    "evict": 1845,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.5678182190004009,
+    "decide": 0.052600347000407055,
+    "apply": 0.10512222499892232
+   },
+   "report": {
+    "update": 3,
+    "mode": "Normal",
+    "active_before": 4545,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 9231,
+    "uncertified": 412,
+    "guaranteed": 0.896709334598975,
+    "weakest_view": 20,
+    "observability": {
+     "eigenvalues": [
+      317357.75871912955,
+      502388.51060267555,
+      1963587.4864667829,
+      3098165.8889133018,
+      26265184.450889334,
+      67372372.38204211
+     ],
+     "weakest": [
+      0.7014417083412203,
+      -0.21161964901619823,
+      -0.06644529191323091,
+      -0.19249796208845318,
+      -0.6417949953261776,
+      0.09912313402148036
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 212.29155592086386,
+     "log_det": 90.34342844127863,
+     "worst_std": 0.0017739930670013775
+    },
+    "importance": [
+     736,
+     830,
+     452,
+     2527
+    ]
+   }
+  },
+  {
+   "keyframe": 25,
+   "counts": {
+    "evict": 2806,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.44984304399986286,
+    "decide": 0.03902952699900197,
+    "apply": 0.05952267199972994
+   },
+   "report": {
+    "update": 4,
+    "mode": "Guarded",
+    "active_before": 5506,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 11076,
+    "uncertified": 1938,
+    "guaranteed": 0.6756519964091224,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      145890.16770861438,
+      330162.5682019846,
+      1032966.2071637871,
+      1441456.3719167956,
+      9158019.130230818,
+      23892609.336325686
+     ],
+     "weakest": [
+      -0.7137322992790266,
+      0.2451677466792281,
+      0.12150705665205919,
+      0.20404367923046093,
+      0.60475952646299,
+      -0.0913625101243098
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 163.7712102987383,
+     "log_det": 85.65095341010651,
+     "worst_std": 0.0026145227858442124
+    },
+    "importance": [
+     905,
+     1211,
+     804,
+     2586
+    ]
+   }
+  },
+  {
+   "keyframe": 30,
+   "counts": {
+    "evict": 1820,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.41950661900045816,
+    "decide": 0.027007710999896517,
+    "apply": 0.06855858800008718
+   },
+   "report": {
+    "update": 5,
+    "mode": "Guarded",
+    "active_before": 4520,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 13882,
+    "uncertified": 488,
+    "guaranteed": 0.7051973679393334,
+    "weakest_view": 25,
+    "observability": {
+     "eigenvalues": [
+      423116.35867057217,
+      978315.6951164991,
+      2822032.863981498,
+      4042614.1618216536,
+      22885290.122880727,
+      53994373.611491814
+     ],
+     "weakest": [
+      -0.7125923758775257,
+      0.2458306205929584,
+      0.14755354203065021,
+      0.21594870710239503,
+      0.5859420479573363,
+      -0.14158190700326292
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 127.61117008366601,
+     "log_det": 91.56637493837196,
+     "worst_std": 0.0015366144221434753
+    },
+    "importance": [
+     859,
+     1075,
+     401,
+     2185
+    ]
+   }
+  },
+  {
+   "keyframe": 35,
+   "counts": {
+    "evict": 1794,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4317305970016605,
+    "decide": 0.035831957999107544,
+    "apply": 0.10574081699996896
+   },
+   "report": {
+    "update": 6,
+    "mode": "Guarded",
+    "active_before": 4494,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 15702,
+    "uncertified": 698,
+    "guaranteed": 0.6619559689220346,
+    "weakest_view": 25,
+    "observability": {
+     "eigenvalues": [
+      530910.0598655154,
+      987760.0543323733,
+      2178073.348902094,
+      3841321.4259225335,
+      24962002.030562453,
+      52120530.46094352
+     ],
+     "weakest": [
+      0.7121365080330705,
+      -0.22741757410932512,
+      -0.22483816495984077,
+      -0.1943746325137882,
+      -0.5695625496991489,
+      0.16854567542811733
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 98.17205285985001,
+     "log_det": 91.54422550588102,
+     "worst_std": 0.0013719111334040846
+    },
+    "importance": [
+     854,
+     1090,
+     380,
+     2170
+    ]
+   }
+  },
+  {
+   "keyframe": 40,
+   "counts": {
+    "evict": 3560,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4261205080001673,
+    "decide": 0.02939990699996997,
+    "apply": 0.08399142800044501
+   },
+   "report": {
+    "update": 7,
+    "mode": "Guarded",
+    "active_before": 6260,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 17496,
+    "uncertified": 2429,
+    "guaranteed": 0.5304816381059482,
+    "weakest_view": 40,
+    "observability": {
+     "eigenvalues": [
+      184546.5713970367,
+      288021.4704790241,
+      693444.1177444065,
+      1026474.0228866303,
+      8348476.461227713,
+      14567803.173441913
+     ],
+     "weakest": [
+      -0.7054832681688322,
+      0.2227285260489321,
+      0.27188791080610497,
+      0.18396381789377492,
+      0.5643844286635035,
+      -0.16244955021021365
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 78.9383572025323,
+     "log_det": 84.42402218295946,
+     "worst_std": 0.0023252885745826705
+    },
+    "importance": [
+     1077,
+     1393,
+     645,
+     3145
+    ]
+   }
+  },
+  {
+   "keyframe": 45,
+   "counts": {
+    "evict": 1850,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.40091046599991387,
+    "decide": 0.028594839001016226,
+    "apply": 0.06290672399882169
+   },
+   "report": {
+    "update": 8,
+    "mode": "Guarded",
+    "active_before": 4550,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 21056,
+    "uncertified": 743,
+    "guaranteed": 0.4927692755767668,
+    "weakest_view": 40,
+    "observability": {
+     "eigenvalues": [
+      156151.63276781642,
+      182162.01403944916,
+      502344.24058030907,
+      667787.4093126181,
+      6835382.307736016,
+      10823430.055235256
+     ],
+     "weakest": [
+      -0.6322170099619229,
+      0.39504001710282444,
+      0.2716936659236059,
+      0.3340160081897776,
+      0.4899082100887438,
+      -0.13729836510245672
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 69.31358874312082,
+     "log_det": 82.55108939710819,
+     "worst_std": 0.0025273838106524187
+    },
+    "importance": [
+     903,
+     1215,
+     320,
+     2112
+    ]
+   }
+  },
+  {
+   "keyframe": 50,
+   "counts": {
+    "evict": 1829,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4453774159992463,
+    "decide": 0.037149088999285595,
+    "apply": 0.08415088299989293
+   },
+   "report": {
+    "update": 9,
+    "mode": "Guarded",
+    "active_before": 4529,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 22906,
+    "uncertified": 523,
+    "guaranteed": 0.48673385709802136,
+    "weakest_view": 40,
+    "observability": {
+     "eigenvalues": [
+      579197.9333089691,
+      1023071.4590957988,
+      2587912.328791879,
+      3194172.993252253,
+      36769645.422537334,
+      57584825.69823587
+     ],
+     "weakest": [
+      -0.6208443127093748,
+      0.42691913725202824,
+      0.07386467692024938,
+      0.39134351301852593,
+      0.49417013628441675,
+      -0.17170477672689896
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 99.42166984134876,
+     "log_det": 92.14125200407474,
+     "worst_std": 0.001313519685555303
+    },
+    "importance": [
+     901,
+     1223,
+     281,
+     2124
+    ]
+   }
+  },
+  {
+   "keyframe": 56,
+   "counts": {
+    "evict": 2923,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.45963070200014045,
+    "decide": 0.03242338599920913,
+    "apply": 0.07653043300160789
+   },
+   "report": {
+    "update": 10,
+    "mode": "Guarded",
+    "active_before": 5623,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 24735,
+    "uncertified": 1646,
+    "guaranteed": 0.44397402248652096,
+    "weakest_view": 40,
+    "observability": {
+     "eigenvalues": [
+      292085.3671603815,
+      538284.7731744379,
+      1604637.2483654332,
+      2134131.770380076,
+      23663550.29625759,
+      37138726.10034933
+     ],
+     "weakest": [
+      -0.6274886271863908,
+      0.40951682428124886,
+      0.08340025855159783,
+      0.38033041684115393,
+      0.524471135824898,
+      -0.10898253056265897
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 127.1502453594561,
+     "log_det": 89.0551160985438,
+     "worst_std": 0.0018490469056143966
+    },
+    "importance": [
+     1047,
+     1465,
+     433,
+     2678
+    ]
+   }
+  },
+  {
+   "keyframe": 61,
+   "counts": {
+    "evict": 1850,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4156928380016325,
+    "decide": 0.027591743999437313,
+    "apply": 0.0788695920000464
+   },
+   "report": {
+    "update": 11,
+    "mode": "Normal",
+    "active_before": 4550,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 27658,
+    "uncertified": 164,
+    "guaranteed": 0.44271014755543747,
+    "weakest_view": 40,
+    "observability": {
+     "eigenvalues": [
+      484375.338190023,
+      814854.96465499,
+      2473412.2173835486,
+      3830931.6536337626,
+      39474314.57166299,
+      59870115.56302648
+     ],
+     "weakest": [
+      -0.6190836285546375,
+      0.3836730351569968,
+      -0.005701317502089445,
+      0.3732886563661211,
+      0.5502206098162897,
+      -0.1655621257701991
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 123.60273292761887,
+     "log_det": 91.98155654504103,
+     "worst_std": 0.0014362490055619332
+    },
+    "importance": [
+     980,
+     1213,
+     239,
+     2118
+    ]
+   }
+  },
+  {
+   "keyframe": 66,
+   "counts": {
+    "evict": 1754,
+    "archive": 100,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4083044199996948,
+    "decide": 0.03681404700000712,
+    "apply": 0.07281190600042464
+   },
+   "report": {
+    "update": 12,
+    "mode": "Normal",
+    "active_before": 4554,
+    "active_after": 2700,
+    "archived": 0,
+    "archive_bytes": 0,
+    "discarded": 29508,
+    "uncertified": 108,
+    "guaranteed": 0.44271014755543747,
+    "weakest_view": 40,
+    "observability": {
+     "eigenvalues": [
+      752966.9798549365,
+      1272588.3226643787,
+      3601302.2534285765,
+      6041762.959363866,
+      59625086.88987687,
+      85134823.37448414
+     ],
+     "weakest": [
+      -0.5858063690887041,
+      0.4024609818176044,
+      -0.018758252919809485,
+      0.4035008770595332,
+      0.5440203544741803,
+      -0.18903195530621436
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 113.06581251529232,
+     "log_det": 94.46372028763456,
+     "worst_std": 0.001152117330440954
+    },
+    "importance": [
+     999,
+     1164,
+     228,
+     2163
+    ]
+   }
+  },
+  {
+   "keyframe": 71,
+   "counts": {
+    "evict": 2498,
+    "archive": 12,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4327001999990898,
+    "decide": 0.03456362100041588,
+    "apply": 0.08012550599960377
+   },
+   "report": {
+    "update": 13,
+    "mode": "Normal",
+    "active_before": 5210,
+    "active_after": 2700,
+    "archived": 100,
+    "archive_bytes": 5600,
+    "discarded": 31262,
+    "uncertified": 769,
+    "guaranteed": 0.44271014755543747,
+    "weakest_view": 40,
+    "observability": {
+     "eigenvalues": [
+      156569.19585139988,
+      273389.1604474393,
+      803413.3474021488,
+      1242395.5418142637,
+      12546669.815942947,
+      17270012.67757849
+     ],
+     "weakest": [
+      -0.5430244080397972,
+      0.443858386895648,
+      0.00454680946422372,
+      0.4360039288327922,
+      0.5024622638582626,
+      -0.25598007465409756
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 110.30274878571575,
+     "log_det": 85.12341775852649,
+     "worst_std": 0.0025240199501467856
+    },
+    "importance": [
+     1027,
+     1232,
+     351,
+     2600
+    ]
+   }
+  },
+  {
+   "keyframe": 76,
+   "counts": {
+    "evict": 1817,
+    "archive": 2,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4252848560008715,
+    "decide": 0.04214798800057906,
+    "apply": 0.08890188700024737
+   },
+   "report": {
+    "update": 14,
+    "mode": "Normal",
+    "active_before": 4519,
+    "active_after": 2700,
+    "archived": 112,
+    "archive_bytes": 6272,
+    "discarded": 33760,
+    "uncertified": 155,
+    "guaranteed": 0.4673482082567132,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      640390.2817943003,
+      1077862.886828814,
+      3503644.126771325,
+      4894262.155873215,
+      51626309.142082006,
+      68746784.2216603
+     ],
+     "weakest": [
+      -0.5089927685098253,
+      0.47177970674395936,
+      0.02595565483894512,
+      0.4621883969888974,
+      0.47184227086543357,
+      -0.2853477369886656
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 107.351385828404,
+     "log_det": 93.53989956497084,
+     "worst_std": 0.0012492289544359617
+    },
+    "importance": [
+     1128,
+     1128,
+     213,
+     2050
+    ]
+   }
+  },
+  {
+   "keyframe": 82,
+   "counts": {
+    "evict": 1844,
+    "archive": 1,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.3931471150008292,
+    "decide": 0.04091051199975482,
+    "apply": 0.09905430599974352
+   },
+   "report": {
+    "update": 15,
+    "mode": "Normal",
+    "active_before": 4545,
+    "active_after": 2700,
+    "archived": 114,
+    "archive_bytes": 6384,
+    "discarded": 35577,
+    "uncertified": 213,
+    "guaranteed": 0.4673482082567132,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      2087920.4287010585,
+      3115489.7759379437,
+      11067018.360013688,
+      16512670.352102537,
+      180352740.3698735,
+      220143216.75898582
+     ],
+     "weakest": [
+      -0.4918216128921479,
+      0.5006163715535431,
+      0.05498706388763111,
+      0.4807021115614587,
+      0.4597387055438013,
+      -0.24907222847000432
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 105.43659314447235,
+     "log_det": 100.56329289744284,
+     "worst_std": 0.000691992570195418
+    },
+    "importance": [
+     1102,
+     1138,
+     218,
+     2087
+    ]
+   }
+  },
+  {
+   "keyframe": 88,
+   "counts": {
+    "evict": 2606,
+    "archive": 5,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.456664888000887,
+    "decide": 0.04239588099881075,
+    "apply": 0.07924206900133868
+   },
+   "report": {
+    "update": 16,
+    "mode": "Normal",
+    "active_before": 5311,
+    "active_after": 2700,
+    "archived": 115,
+    "archive_bytes": 6440,
+    "discarded": 37421,
+    "uncertified": 989,
+    "guaranteed": 0.46706987960075536,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      224022.91320134883,
+      357773.20080538635,
+      1401344.1288240645,
+      2000502.392442555,
+      20154198.75041219,
+      26531989.24146427
+     ],
+     "weakest": [
+      -0.4803561694909622,
+      0.5435229474854855,
+      0.09406484227576846,
+      0.509565336948784,
+      0.44728393830171376,
+      -0.07261409886431662
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 118.4342657735982,
+     "log_det": 87.68521599048817,
+     "worst_std": 0.0021108938869967087
+    },
+    "importance": [
+     1169,
+     1156,
+     349,
+     2637
+    ]
+   }
+  },
+  {
+   "keyframe": 93,
+   "counts": {
+    "evict": 1792,
+    "archive": 2,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4645335179993708,
+    "decide": 0.04191929499938851,
+    "apply": 0.07509808699978748
+   },
+   "report": {
+    "update": 17,
+    "mode": "Normal",
+    "active_before": 4494,
+    "active_after": 2700,
+    "archived": 120,
+    "archive_bytes": 6720,
+    "discarded": 40027,
+    "uncertified": 181,
+    "guaranteed": 0.46706987960075536,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      1123711.3819272316,
+      1814452.2390986988,
+      6630022.632566041,
+      9611043.081465516,
+      93719245.5487565,
+      123015709.68106802
+     ],
+     "weakest": [
+      -0.4358355785169149,
+      0.5908796589548713,
+      0.1422022116679566,
+      0.5339858137456247,
+      0.39420060373943144,
+      -0.012334620336038542
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 109.47269170673415,
+     "log_det": 97.11330631737314,
+     "worst_std": 0.000943181616604981
+    },
+    "importance": [
+     1225,
+     1083,
+     199,
+     1987
+    ]
+   }
+  },
+  {
+   "keyframe": 98,
+   "counts": {
+    "evict": 1820,
+    "archive": 1,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4986486479992891,
+    "decide": 0.09046909000062442,
+    "apply": 0.08819800700075575
+   },
+   "report": {
+    "update": 18,
+    "mode": "Normal",
+    "active_before": 4521,
+    "active_after": 2700,
+    "archived": 122,
+    "archive_bytes": 6832,
+    "discarded": 41819,
+    "uncertified": 208,
+    "guaranteed": 0.46706987960075536,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      1544105.6899121567,
+      2169130.7324060993,
+      8950139.639730964,
+      12459524.664449748,
+      122665146.62241861,
+      156664858.17504087
+     ],
+     "weakest": [
+      -0.46433134264742026,
+      0.5716317945491455,
+      0.1328239643733517,
+      0.5125147042249566,
+      0.4208353320891487,
+      -0.014750979714417347
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 101.45993191952647,
+     "log_det": 98.68008238380507,
+     "worst_std": 0.0008046467170678101
+    },
+    "importance": [
+     1271,
+     1091,
+     198,
+     1961
+    ]
+   }
+  },
+  {
+   "keyframe": 103,
+   "counts": {
+    "evict": 2578,
+    "archive": 9,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.5412941239992506,
+    "decide": 0.04359485799977847,
+    "apply": 0.0728028080011427
+   },
+   "report": {
+    "update": 19,
+    "mode": "Normal",
+    "active_before": 5287,
+    "active_after": 2700,
+    "archived": 123,
+    "archive_bytes": 6888,
+    "discarded": 43639,
+    "uncertified": 963,
+    "guaranteed": 0.46706987960075536,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      576474.3582959477,
+      672963.367214662,
+      3451971.2174714347,
+      4644538.547554494,
+      45862290.45552953,
+      57984209.65692004
+     ],
+     "weakest": [
+      -0.5383156690308014,
+      0.5056456337829682,
+      0.12344923020019584,
+      0.45680794637606537,
+      0.4800584484689077,
+      -0.01301565428348679
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 100.58419567579861,
+     "log_det": 92.60813140195954,
+     "worst_std": 0.0013166167696423603
+    },
+    "importance": [
+     1261,
+     1118,
+     359,
+     2549
+    ]
+   }
+  },
+  {
+   "keyframe": 108,
+   "counts": {
+    "evict": 1929,
+    "archive": 1,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.44391188099871215,
+    "decide": 0.051476636001098086,
+    "apply": 0.08050143699983892
+   },
+   "report": {
+    "update": 20,
+    "mode": "Normal",
+    "active_before": 4630,
+    "active_after": 2700,
+    "archived": 132,
+    "archive_bytes": 7392,
+    "discarded": 46217,
+    "uncertified": 191,
+    "guaranteed": 0.4670698547342966,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      2525456.3496669387,
+      3753475.3633418153,
+      18137064.56902133,
+      23165278.583210483,
+      225830997.62126672,
+      280787170.04107124
+     ],
+     "weakest": [
+      -0.6111837111624656,
+      0.41402148190025917,
+      0.038232600584249356,
+      0.38773048562092016,
+      0.5456773302782413,
+      -0.07402887090812672
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 111.18274528011617,
+     "log_det": 102.24047081220175,
+     "worst_std": 0.0006292100867808815
+    },
+    "importance": [
+     1378,
+     996,
+     173,
+     2083
+    ]
+   }
+  },
+  {
+   "keyframe": 113,
+   "counts": {
+    "evict": 1968,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4555477920002886,
+    "decide": 0.04090284000085376,
+    "apply": 0.09928031699928397
+   },
+   "report": {
+    "update": 21,
+    "mode": "Normal",
+    "active_before": 4668,
+    "active_after": 2700,
+    "archived": 133,
+    "archive_bytes": 7448,
+    "discarded": 48146,
+    "uncertified": 112,
+    "guaranteed": 0.4670698547342966,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      1073419.3472648368,
+      1730574.184636552,
+      12384744.438891456,
+      14215088.367792366,
+      157213868.77541018,
+      181563396.84182265
+     ],
+     "weakest": [
+      -0.6660351092931142,
+      0.29706833462251864,
+      0.01011468825570638,
+      0.2971950958456513,
+      0.6073103767836056,
+      -0.10437677946388053
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 169.1448894641796,
+     "log_det": 98.94301604618671,
+     "worst_std": 0.0009650157194347316
+    },
+    "importance": [
+     1420,
+     954,
+     155,
+     2139
+    ]
+   }
+  },
+  {
+   "keyframe": 119,
+   "counts": {
+    "evict": 2280,
+    "archive": 6,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4559733189998951,
+    "decide": 0.0428292610013159,
+    "apply": 0.08189488199968764
+   },
+   "report": {
+    "update": 22,
+    "mode": "Normal",
+    "active_before": 4986,
+    "active_after": 2700,
+    "archived": 133,
+    "archive_bytes": 7448,
+    "discarded": 50114,
+    "uncertified": 959,
+    "guaranteed": 0.4635190567119418,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      862746.4188191626,
+      1402875.1427002966,
+      10346730.80374485,
+      10998435.917054215,
+      133395827.61527835,
+      154531755.28248963
+     ],
+     "weakest": [
+      -0.6409941301393141,
+      0.35010686317440637,
+      0.028042896590016214,
+      0.3474335028782361,
+      0.5804628559958789,
+      -0.0901007176599069
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 179.11607850426847,
+     "log_det": 97.75292605979807,
+     "worst_std": 0.0010763605291109334
+    },
+    "importance": [
+     1327,
+     1133,
+     335,
+     2191
+    ]
+   }
+  },
+  {
+   "keyframe": 124,
+   "counts": {
+    "evict": 1943,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 2,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.42767023800115567,
+    "decide": 0.043898299998545554,
+    "apply": 0.13698218800163886
+   },
+   "report": {
+    "update": 23,
+    "mode": "Normal",
+    "active_before": 4641,
+    "active_after": 2700,
+    "archived": 139,
+    "archive_bytes": 7784,
+    "discarded": 52394,
+    "uncertified": 183,
+    "guaranteed": 0.4635190567119418,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      2432946.6761203813,
+      3072904.081255574,
+      18044851.510166332,
+      21231533.40275406,
+      246952809.3346442,
+      265786391.1796134
+     ],
+     "weakest": [
+      -0.41318466444168983,
+      -0.5944048610583798,
+      -0.15934503718426304,
+      -0.5565736564337077,
+      0.35614501247689717,
+      -0.11813952935816036
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 109.24464304472178,
+     "log_det": 101.94536637155029,
+     "worst_std": 0.0006410590071871086
+    },
+    "importance": [
+     1364,
+     1031,
+     160,
+     2086
+    ]
+   }
+  },
+  {
+   "keyframe": 129,
+   "counts": {
+    "evict": 1941,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 16,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.39577800199913327,
+    "decide": 0.04305556700091984,
+    "apply": 0.12624020600014774
+   },
+   "report": {
+    "update": 24,
+    "mode": "Normal",
+    "active_before": 4625,
+    "active_after": 2700,
+    "archived": 137,
+    "archive_bytes": 7672,
+    "discarded": 54337,
+    "uncertified": 205,
+    "guaranteed": 0.46291610428376007,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      2075924.207851422,
+      3058462.540683301,
+      13801486.47911724,
+      18013034.43716759,
+      202102347.64153513,
+      216005862.43785983
+     ],
+     "weakest": [
+      -0.4195092745314265,
+      -0.5931880939264046,
+      -0.1451414081575108,
+      -0.5538135917061341,
+      0.3511624107975631,
+      -0.1450837424680149
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 104.05286552413469,
+     "log_det": 100.94171233965045,
+     "worst_std": 0.0006939887275727055
+    },
+    "importance": [
+     1396,
+     1035,
+     147,
+     2047
+    ]
+   }
+  },
+  {
+   "keyframe": 135,
+   "counts": {
+    "evict": 2740,
+    "archive": 1,
+    "merge": 0,
+    "retrieve": 28,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4217118050000863,
+    "decide": 0.04724896799962153,
+    "apply": 0.08994106899990584
+   },
+   "report": {
+    "update": 25,
+    "mode": "Normal",
+    "active_before": 5413,
+    "active_after": 2700,
+    "archived": 121,
+    "archive_bytes": 6776,
+    "discarded": 56278,
+    "uncertified": 1295,
+    "guaranteed": 0.46034040526651926,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      2210759.196511125,
+      2766519.525686364,
+      13022524.36149564,
+      14960278.724120168,
+      182416599.81101793,
+      192320365.4147454
+     ],
+     "weakest": [
+      -0.3598847897795454,
+      -0.6341583544520268,
+      -0.17342645642730492,
+      -0.5800957496929317,
+      0.2966893831873221,
+      -0.11710557146105323
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 86.99290529617733,
+     "log_det": 100.44191132882489,
+     "worst_std": 0.0006724964470872068
+    },
+    "importance": [
+     1601,
+     1167,
+     313,
+     2332
+    ]
+   }
+  },
+  {
+   "keyframe": 140,
+   "counts": {
+    "evict": 1950,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 82,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4689578640009131,
+    "decide": 0.049623807999523706,
+    "apply": 0.0937936290010839
+   },
+   "report": {
+    "update": 26,
+    "mode": "Normal",
+    "active_before": 4568,
+    "active_after": 2700,
+    "archived": 94,
+    "archive_bytes": 5264,
+    "discarded": 59018,
+    "uncertified": 420,
+    "guaranteed": 0.43564317348191,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      1779784.5764210657,
+      2100186.999915654,
+      8805394.118266676,
+      9619604.408262972,
+      110041457.80022514,
+      128142380.48454912
+     ],
+     "weakest": [
+      -0.25143532148933556,
+      0.6548333097283998,
+      0.3033987130679417,
+      0.5958898631772119,
+      0.23265744721764406,
+      -0.08190616401245093
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 71.99881501514534,
+     "log_det": 98.20525781468338,
+     "worst_std": 0.00074949283081657
+    },
+    "importance": [
+     1476,
+     1047,
+     179,
+     1866
+    ]
+   }
+  },
+  {
+   "keyframe": 146,
+   "counts": {
+    "evict": 1834,
+    "archive": 1,
+    "merge": 0,
+    "retrieve": 7,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4030940609991376,
+    "decide": 0.041060596999159316,
+    "apply": 0.07267315800163487
+   },
+   "report": {
+    "update": 27,
+    "mode": "Normal",
+    "active_before": 4528,
+    "active_after": 2700,
+    "archived": 12,
+    "archive_bytes": 672,
+    "discarded": 60968,
+    "uncertified": 427,
+    "guaranteed": 0.43564317348191,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      2235265.9882837175,
+      2735908.208129766,
+      11454197.847858913,
+      12201464.61200684,
+      154419420.6858214,
+      163122600.25430536
+     ],
+     "weakest": [
+      0.2876018093070399,
+      -0.6276107673975938,
+      -0.33645561680847835,
+      -0.5765385308888609,
+      -0.2690132524106324,
+      0.07363921696973184
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 72.97681846783442,
+     "log_det": 99.7783716613508,
+     "worst_std": 0.0006688004244909642
+    },
+    "importance": [
+     1508,
+     1019,
+     179,
+     1822
+    ]
+   }
+  },
+  {
+   "keyframe": 151,
+   "counts": {
+    "evict": 2872,
+    "archive": 1,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.42389086699949985,
+    "decide": 0.05220504600038112,
+    "apply": 0.09104379999917
+   },
+   "report": {
+    "update": 28,
+    "mode": "Normal",
+    "active_before": 5573,
+    "active_after": 2700,
+    "archived": 6,
+    "archive_bytes": 336,
+    "discarded": 62802,
+    "uncertified": 1445,
+    "guaranteed": 0.43564317348191,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      1020308.1148400718,
+      1556826.1980442419,
+      5224571.894481731,
+      7010274.73316399,
+      70190072.47383712,
+      81519805.70982848
+     ],
+     "weakest": [
+      0.0608368409543546,
+      -0.6853780376909565,
+      -0.34617239296127594,
+      -0.616644232448737,
+      -0.07424679208553968,
+      0.14476810089852965
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 79.89724331713887,
+     "log_det": 95.60941298744443,
+     "worst_std": 0.0009898040266449908
+    },
+    "importance": [
+     1729,
+     1112,
+     354,
+     2378
+    ]
+   }
+  },
+  {
+   "keyframe": 156,
+   "counts": {
+    "evict": 1788,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 2,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.3922627410011046,
+    "decide": 0.04807478200018522,
+    "apply": 0.09212471199862193
+   },
+   "report": {
+    "update": 29,
+    "mode": "Guarded",
+    "active_before": 4486,
+    "active_after": 2700,
+    "archived": 7,
+    "archive_bytes": 392,
+    "discarded": 65674,
+    "uncertified": 642,
+    "guaranteed": 0.43564317348191,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      688082.3094020443,
+      1031366.5492255891,
+      2941269.6408963227,
+      3844943.1144111366,
+      41860834.40936496,
+      49126732.11202547
+     ],
+     "weakest": [
+      -0.04514841512508297,
+      -0.7112053737479326,
+      -0.26680932971541205,
+      -0.6425180674902236,
+      0.03620191305341075,
+      0.08259099818062418
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 71.39659229826367,
+     "log_det": 92.60568195902822,
+     "worst_std": 0.001205184693455015
+    },
+    "importance": [
+     1618,
+     959,
+     150,
+     1759
+    ]
+   }
+  },
+  {
+   "keyframe": 161,
+   "counts": {
+    "evict": 1812,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.44354117100010626,
+    "decide": 0.04690325999945344,
+    "apply": 0.08568265500070993
+   },
+   "report": {
+    "update": 30,
+    "mode": "Guarded",
+    "active_before": 4512,
+    "active_after": 2700,
+    "archived": 5,
+    "archive_bytes": 280,
+    "discarded": 67462,
+    "uncertified": 419,
+    "guaranteed": 0.43564317348191,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      772470.2182256121,
+      832783.2754263872,
+      2585020.6502305125,
+      3894325.0050594346,
+      41868763.490657166,
+      48016689.34244796
+     ],
+     "weakest": [
+      -0.11053248522259877,
+      -0.680459371571871,
+      -0.3287752640356116,
+      -0.6334202890653041,
+      0.09881641814783017,
+      0.07535576961125706
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 62.15992307476109,
+     "log_det": 92.36853544066187,
+     "worst_std": 0.0011374877118998164
+    },
+    "importance": [
+     1641,
+     935,
+     126,
+     1810
+    ]
+   }
+  },
+  {
+   "keyframe": 166,
+   "counts": {
+    "evict": 3130,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4630770809999376,
+    "decide": 0.03939690500010329,
+    "apply": 0.08005732799938414
+   },
+   "report": {
+    "update": 31,
+    "mode": "Guarded",
+    "active_before": 5830,
+    "active_after": 2700,
+    "archived": 5,
+    "archive_bytes": 280,
+    "discarded": 69274,
+    "uncertified": 1651,
+    "guaranteed": 0.43542381964631877,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      649037.354818739,
+      754536.9254524854,
+      2138751.0614909264,
+      3610040.462299048,
+      32677578.58640561,
+      41965850.11320931
+     ],
+     "weakest": [
+      -0.6631649685772045,
+      0.16546360595328946,
+      -0.12426206381806758,
+      0.18124621896322873,
+      0.6059919034242648,
+      -0.3425150801765882
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 64.65860524303626,
+     "log_det": 91.44809933973917,
+     "worst_std": 0.0012408845219299498
+    },
+    "importance": [
+     1771,
+     987,
+     300,
+     2772
+    ]
+   }
+  },
+  {
+   "keyframe": 172,
+   "counts": {
+    "evict": 1787,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4115809930008254,
+    "decide": 0.03772937199937587,
+    "apply": 0.08088415700149199
+   },
+   "report": {
+    "update": 32,
+    "mode": "Guarded",
+    "active_before": 4487,
+    "active_after": 2700,
+    "archived": 5,
+    "archive_bytes": 280,
+    "discarded": 72404,
+    "uncertified": 495,
+    "guaranteed": 0.43542381964631877,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      499967.477568716,
+      614165.9329404867,
+      1566973.7107496646,
+      3062212.50609316,
+      24672593.64477991,
+      33397664.601122443
+     ],
+     "weakest": [
+      -0.683118107948371,
+      0.09147698033269186,
+      -0.11749388231732587,
+      0.11440445666617297,
+      0.6271689925875712,
+      -0.3236471463057585
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 66.79967417787137,
+     "log_det": 89.99668874979129,
+     "worst_std": 0.0014136941568988076
+    },
+    "importance": [
+     1743,
+     844,
+     94,
+     1806
+    ]
+   }
+  },
+  {
+   "keyframe": 177,
+   "counts": {
+    "evict": 1733,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.3944770510006492,
+    "decide": 0.0413469469986012,
+    "apply": 0.1075844920014788
+   },
+   "report": {
+    "update": 33,
+    "mode": "Guarded",
+    "active_before": 4433,
+    "active_after": 2700,
+    "archived": 5,
+    "archive_bytes": 280,
+    "discarded": 74191,
+    "uncertified": 684,
+    "guaranteed": 0.42843786659166255,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      946902.805749505,
+      1295824.3941189833,
+      3600193.239167987,
+      6251610.159303148,
+      48642641.145928286,
+      77553745.62890397
+     ],
+     "weakest": [
+      0.5656462754710517,
+      -0.03650673266568813,
+      0.2256059553477357,
+      -0.038347525067381864,
+      -0.6351922012226805,
+      0.47209515699118376
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 81.9025407444195,
+     "log_det": 94.44786935309551,
+     "worst_std": 0.0010274379149263423
+    },
+    "importance": [
+     1693,
+     938,
+     104,
+     1698
+    ]
+   }
+  },
+  {
+   "keyframe": 182,
+   "counts": {
+    "evict": 2806,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 1,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.46471110399943427,
+    "decide": 0.08509070299987798,
+    "apply": 0.09896269099954225
+   },
+   "report": {
+    "update": 34,
+    "mode": "Guarded",
+    "active_before": 5505,
+    "active_after": 2700,
+    "archived": 5,
+    "archive_bytes": 280,
+    "discarded": 75924,
+    "uncertified": 1518,
+    "guaranteed": 0.41988489238037163,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      91938.24105761,
+      111854.4355335572,
+      289691.96367901657,
+      686974.5676473227,
+      4179659.10892313,
+      6878192.907965467
+     ],
+     "weakest": [
+      -0.489485346269135,
+      0.3877358159794555,
+      0.03251082921723721,
+      0.390767749091552,
+      0.4599958315949797,
+      -0.49468422247258276
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 74.81318794923953,
+     "log_det": 80.07008549467535,
+     "worst_std": 0.0032908584418388964
+    },
+    "importance": [
+     1835,
+     979,
+     279,
+     2412
+    ]
+   }
+  },
+  {
+   "keyframe": 187,
+   "counts": {
+    "evict": 1764,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.4285799270001007,
+    "decide": 0.042143495000345865,
+    "apply": 0.10635152199938602
+   },
+   "report": {
+    "update": 35,
+    "mode": "Guarded",
+    "active_before": 4464,
+    "active_after": 2700,
+    "archived": 4,
+    "archive_bytes": 224,
+    "discarded": 78730,
+    "uncertified": 248,
+    "guaranteed": 0.41988489238037163,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      343336.86367080297,
+      462895.4042431159,
+      1466799.8183225826,
+      2046552.293554599,
+      18885753.599809587,
+      24634770.41989636
+     ],
+     "weakest": [
+      -0.5154986124105694,
+      -0.4272854174443535,
+      -0.3629048502623436,
+      -0.43071266720141704,
+      0.48034517027679363,
+      0.06118445882941036
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 71.75102072207598,
+     "log_det": 88.2981059491893,
+     "worst_std": 0.0017056383214493149
+    },
+    "importance": [
+     1738,
+     835,
+     95,
+     1796
+    ]
+   }
+  },
+  {
+   "keyframe": 192,
+   "counts": {
+    "evict": 1644,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.36824038200029463,
+    "decide": 0.05040740500044194,
+    "apply": 0.09933111800091865
+   },
+   "report": {
+    "update": 36,
+    "mode": "Guarded",
+    "active_before": 4344,
+    "active_after": 2700,
+    "archived": 4,
+    "archive_bytes": 224,
+    "discarded": 80494,
+    "uncertified": 375,
+    "guaranteed": 0.41988489238037163,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      565395.8325540315,
+      712493.2019192573,
+      2162070.8794304216,
+      3010883.692409973,
+      29622116.375650954,
+      37184492.77654392
+     ],
+     "weakest": [
+      -0.48301563938148584,
+      -0.4864594387299964,
+      -0.304579951449848,
+      -0.4767671566108599,
+      0.4546169907600464,
+      0.05745110832417338
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 65.76718581135,
+     "log_det": 90.86317299380656,
+     "worst_std": 0.0013294442434823132
+    },
+    "importance": [
+     1686,
+     873,
+     108,
+     1677
+    ]
+   }
+  },
+  {
+   "keyframe": 197,
+   "counts": {
+    "evict": 2481,
+    "archive": 0,
+    "merge": 0,
+    "retrieve": 0,
+    "refine": 60
+   },
+   "active": 2760,
+   "seconds": {
+    "measure": 0.5440658200004691,
+    "decide": 0.04401677399982873,
+    "apply": 0.051352652999412385
+   },
+   "report": {
+    "update": 37,
+    "mode": "Guarded",
+    "active_before": 5181,
+    "active_after": 2700,
+    "archived": 4,
+    "archive_bytes": 224,
+    "discarded": 82138,
+    "uncertified": 990,
+    "guaranteed": 0.41977128839435607,
+    "weakest_view": 5,
+    "observability": {
+     "eigenvalues": [
+      681770.4090961567,
+      1105118.9214398286,
+      3314516.822139959,
+      4181486.802243179,
+      39844445.39448501,
+      57034370.80031885
+     ],
+     "weakest": [
+      -0.48875855327075546,
+      -0.48164789859192164,
+      -0.26620322905644095,
+      -0.48636616665692667,
+      0.45517935087273176,
+      0.1205235649037738
+     ],
+     "rank": 6,
+     "observable": 6,
+     "condition": 83.65627202261685,
+     "log_det": 92.9687516063562,
+     "worst_std": 0.001210747445948482
+    },
+    "importance": [
+     1760,
+     972,
+     222,
+     2227
+    ]
+   }
+  }
+ ],
+ "rendering_with_history": {
+  "psnr": 16.544036184038436,
+  "dssim": 0.19269509719950811,
+  "lpips": 0.45126274547406603,
+  "depth_l1_cm": 8.870117738842964,
+  "coverage": 0.9802155686276299
+ }
+}

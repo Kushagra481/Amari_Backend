@@ -5,7 +5,7 @@ A memory backend for Gaussian splatting SLAM, written in Rust and connected to a
 what the camera pose estimate depends on, not only by what is visible.
 
 **Status: research prototype.** It runs end to end on TUM RGB-D. An advantage in localisation over simpler pruning has *not*
-been shown; see [preliminary results](docs/experiments.md).
+been shown; see [results](docs/experiments.md).
 
 ## What it does
 
@@ -44,7 +44,7 @@ Details are in [integration/monogs](integration/monogs/README.md).
 | [Architecture](docs/architecture.md) | How MonoGS works, where Amari attaches, storage design |
 | [Mathematical model](docs/mathematical_model.md) | Information, attribution, bounds, and their assumptions |
 | [Integration](docs/integration.md) | Interface, versioning, safety |
-| [Experiments](docs/experiments.md) | Protocol, preliminary results, limitations |
+| [Experiments](docs/experiments.md) | Protocol, results, limitations |
 | [Related work](docs/related_work.md) | What already exists and what is left to claim |
 
 ## Licence
