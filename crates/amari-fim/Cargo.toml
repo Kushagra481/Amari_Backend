@@ -1,0 +1,15 @@
+[package]
+name = "amari-fim"
+description = "Pose Fisher information for the MonoGS tracking residual"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+amari-core.workspace = true
+nalgebra.workspace = true
+rayon.workspace = true
+serde.workspace = true
+
+[lints]
+workspace = true

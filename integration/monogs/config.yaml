@@ -1,0 +1,33 @@
+# Settings of the MonoGS integration. `policy` holds the fields of amari_policy::PolicyConfig that
+# differ from their defaults; each variant overrides it. The budget comes from the command line.
+
+# Mapping iterations per keyframe. Upstream uses 150 in its single-threaded mode; fewer keep a full
+# comparison within hours on a laptop GPU. Every variant gets the same number.
+mapping_iterations: 50
+
+# Window keyframes measured per update. The newest one is always among them.
+views_per_update: 3
+
+policy:
+  low_watermark: 0.9
+  max_reference_views: 32
+
+variants:
+  # Conventional pruning: discard the least opaque Gaussians. No hierarchy.
+  opacity:
+    {eviction: opacity, consolidation: false, archive: false, feedback: false, refinement: false}
+  # Significance pruning: discard the smallest rendered contribution, in the spirit of MGS-SLAM.
+  significance:
+    {eviction: visual, consolidation: false, archive: false, feedback: false, refinement: false}
+  # Hierarchical memory without pose information.
+  hierarchy:
+    {eviction: visual, feedback: false, refinement: false}
+  # Everything.
+  amari: {}
+  # Ablations: `amari` with one component removed, and pose information without the hierarchy.
+  amari-average-direction: {directional: false}
+  amari-no-consolidation: {consolidation: false}
+  amari-no-archive: {archive: false}
+  amari-no-feedback: {feedback: false}
+  information-only:
+    {consolidation: false, archive: false, feedback: false, refinement: false}

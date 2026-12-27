@@ -1,0 +1,14 @@
+[package]
+name = "amari-memory"
+description = "Hierarchical Gaussian storage: spatial index, level of detail and archive"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+amari-core.workspace = true
+nalgebra.workspace = true
+serde.workspace = true
+
+[lints]
+workspace = true

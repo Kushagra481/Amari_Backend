@@ -1,0 +1,22 @@
+[package]
+name = "amari-bridge"
+description = "Python bindings for the MonoGS adapter"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "amari"
+crate-type = ["cdylib"]
+
+[dependencies]
+amari-core.workspace = true
+amari-fim.workspace = true
+amari-policy.workspace = true
+nalgebra.workspace = true
+numpy = "0.30"
+pyo3 = { version = "0.30", features = ["abi3-py310"] }
+serde_json = "1"
+
+# PyO3 expands to unsafe code, so the workspace lint cannot be inherited.
+[lints]

@@ -1,0 +1,14 @@
+[package]
+name = "amari-core"
+description = "Gaussian, camera and pose types shared by the Amari crates"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+nalgebra.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

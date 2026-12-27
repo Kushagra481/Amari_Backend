@@ -1,0 +1,18 @@
+[package]
+name = "amari-bench"
+description = "Synthetic worlds, a mock frontend, benchmarks and session replay"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+amari-core.workspace = true
+amari-fim.workspace = true
+amari-policy.workspace = true
+nalgebra.workspace = true
+
+[dev-dependencies]
+amari-memory.workspace = true
+
+[lints]
+workspace = true

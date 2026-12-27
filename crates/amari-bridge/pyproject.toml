@@ -1,0 +1,14 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "amari"
+version = "0.1.0"
+description = "Observability-aware Gaussian memory for MonoGS"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["numpy"]
+
+[tool.maturin]
+features = ["pyo3/extension-module"]

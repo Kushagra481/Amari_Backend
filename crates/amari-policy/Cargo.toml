@@ -1,0 +1,17 @@
+[package]
+name = "amari-policy"
+description = "Observability-guided memory decisions and tracking feedback"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+amari-core.workspace = true
+amari-fim.workspace = true
+amari-memory.workspace = true
+nalgebra.workspace = true
+rmp-serde.workspace = true
+serde.workspace = true
+
+[lints]
+workspace = true
