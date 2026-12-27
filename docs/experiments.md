@@ -1,18 +1,57 @@
 # Experiments
 
-42 runs on one sequence, three seeds each. All raw results and the full tables, including RPE, DSSIM and what each policy did,
-are in [results/desk200](../results/desk200/README.md). Full-length runs are in progress and will be added.
+51 runs on one sequence, three seeds each. **Summary: over the full sequence Amari does not track or render better than
+significance pruning at the same budget, and its depth error is higher.** The full tables, including RPE, DSSIM and what each
+policy did, are next to the raw results: [full sequence](../results/desk-full/README.md),
+[first 200 frames with ablations](../results/desk200/README.md).
 
 ## Protocol
 
-- TUM RGB-D `fr1_desk`, first 200 frames, 50 mapping iterations per keyframe (upstream: 150), no final colour refinement.
+- TUM RGB-D `fr1_desk`, all 592 frames or the first 200, 50 mapping iterations per keyframe (upstream: 150), no final colour refinement.
 - RTX 3070 Ti Laptop GPU, single-process harness (see [integration.md](integration.md)), the same for every variant.
 - The budget applies to the Gaussians in the optimised map. Variants prune to 90 % of it.
 - Source fingerprint `8b70f3cba0b1dca4`, identical in all result files.
 
-## Results
+## Full sequence
 
-Mean ± standard deviation over three seeds. ATE is the RMSE after alignment.
+Mean ± standard deviation over three seeds. ATE is the RMSE after alignment, over all frames.
+
+| Budget | Variant | ATE cm | PSNR dB | LPIPS | Depth L1 cm | Gaussians, end |
+| --- | --- | --- | --- | --- | --- | --- |
+| none | MonoGS | 1.42 ± 0.01 | 18.43 ± 0.05 | 0.347 | 4.61 | 30348 |
+| 3000 | significance pruning | 1.71 ± 0.10 | 14.70 ± 0.34 | 0.512 | 6.92 | 2700 |
+| 3000 | **Amari** | 1.74 ± 0.21 | 14.28 ± 0.38 | 0.524 | 10.56 | 2759 |
+
+Paired differences with 95 % t-intervals: Amari - significance pruning +0.02 cm ATE (-0.26 to +0.31) and -0.42 dB PSNR
+(-1.84 to +1.00). The depth error is higher in all three seeds, by 3.6 cm on average. ATE per seed: Amari 1.64, 1.98, 1.59;
+significance pruning 1.66, 1.83, 1.66.
+
+### Next to published systems
+
+ATE on the full `fr1/desk` sequence. Only the first three rows were run here. The others come from papers with other hardware,
+settings and evaluation details, so small differences between the two groups mean nothing.
+
+| System | ATE cm | Source |
+| --- | --- | --- |
+| MonoGS, this harness | 1.42 | above |
+| Significance pruning, about 2700 Gaussians | 1.71 | above |
+| Amari, about 2760 Gaussians | 1.74 | above |
+| MonoGS | 1.41, 1.50 | [InRaST](https://arxiv.org/abs/2612.10725), [MonoGS](https://arxiv.org/abs/2312.06741) |
+| InRaST-3DGS | 1.42 to 1.46 | [InRaST](https://arxiv.org/abs/2612.10725) |
+| FlashSLAM | 1.48 | [FlashSLAM](https://arxiv.org/abs/2412.00682) |
+| ORB-SLAM2 | 1.60 | [SplaTAM](https://arxiv.org/abs/2312.02126) |
+| GauS-SLAM | 1.76 | [InRaST](https://arxiv.org/abs/2612.10725) |
+| InRaST | 1.82 | [InRaST](https://arxiv.org/abs/2612.10725) |
+| SplaTAM | 1.89, 3.35 | [InRaST](https://arxiv.org/abs/2612.10725), [SplaTAM](https://arxiv.org/abs/2312.02126) |
+| LoopSplat | 1.93 | [InRaST](https://arxiv.org/abs/2612.10725) |
+| Point-SLAM | 4.34 | [SplaTAM](https://arxiv.org/abs/2312.02126) |
+
+Unmodified MonoGS lands within the published range, so the harness and its 50 mapping iterations do not distort tracking
+noticeably.
+
+## First 200 frames, with ablations
+
+Mean ± standard deviation over three seeds.
 
 | Budget | Variant | ATE cm | PSNR dB | LPIPS | Depth L1 cm | Gaussians, end |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -49,19 +88,23 @@ Paired differences in ATE, with 95 % t-intervals over three seeds:
 
 ## Conclusions
 
-1. **No localisation advantage is established.** At 3000 Gaussians Amari has the lower ATE in all three seeds against both
-   significance pruning and the hierarchy without FIM, but the intervals include zero. At 10000 its mean is slightly worse.
-2. **The map can shrink about tenfold at a small cost in tracking.** MonoGS has 1.57 cm with 27533 Gaussians, the budgeted
-   variants 1.64 to 1.73 cm with about 2700. Rendering loses about 0.5 to 1.3 dB, or 4.5 dB with opacity pruning. This holds
-   for simple policies too and is not specific to Amari.
-3. **The FIM does not improve rendering.** The hierarchy without FIM has equal LPIPS and a higher mean PSNR.
-4. **Feedback is worth a closer look.** Without it, ATE is about 0.11 cm higher in every seed. This is one of several ablations
-   examined after the fact with three seeds, so it is a hypothesis for a new experiment, not a finding.
-5. **Consolidation helps rendering, not tracking.** Without it PSNR drops by 1.7 dB while the ATE is not worse.
+1. **No localisation advantage.** On 200 frames at 3000 Gaussians Amari had the lower ATE in all three seeds, with an
+   interval that included zero. Over the full sequence that lead is gone (+0.02 cm). At 10000 there was none.
+2. **A tenfold smaller map cost more over the full sequence.** On 200 frames the budgeted variants lost up to 0.16 cm of
+   ATE. Over the full sequence both tested policies lose about 0.3 cm (20 %) and about 4 dB of PSNR.
+3. **The FIM does not improve rendering.** On 200 frames the hierarchy without FIM has equal LPIPS and a higher mean PSNR. Over
+   the full sequence Amari's depth error is clearly higher than that of significance pruning. The cause has not been
+   investigated.
+4. **Feedback is a hypothesis, not a finding.** Without it, ATE was about 0.11 cm higher in every seed on 200 frames. This is
+   one of several ablations examined after the fact and was not repeated on the full sequence.
+5. **Consolidation helps rendering, not tracking.** Without it PSNR drops by 1.7 dB on 200 frames while the ATE is not worse.
 
 ## Limitations
 
-- One sequence, partial length, three seeds. **The ATE values are not comparable with published full-sequence results.**
+- One sequence and three seeds. The ablations and the budget of 10000 were run on the first 200 frames only; those ATE values
+  are not comparable with published full-sequence results.
+- The hierarchy without FIM was not run on the full sequence.
+- The published values for FlashSLAM and the 1.50 cm for MonoGS were read from summaries of the papers, not checked in the PDF.
 - The budget limits the final map. Peak size is about 21000 Gaussians in every budgeted variant, because MonoGS creates its
   initial map before the first update.
 - Budgets are not exactly equal: Amari ends 2 % larger because it refines after pruning. Variants with a hierarchy also keep
